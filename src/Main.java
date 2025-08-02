@@ -10,9 +10,9 @@ public class Main {
 
         long startImportTime = System.nanoTime();
 //        Choose a file to import:
-//        List<String> words = FileImporter.readFile("src/sample.txt");
+        List<String> words = FileImporter.readFile("src/sample.txt");
 //        List<String> words = FileImporter.readFile("src/words.txt");
-        List<String> words = FileImporter.readFile("src/words_10_mil.txt");
+//        List<String> words = FileImporter.readFile("src/words_10_mil.txt");
         long endImportTime = System.nanoTime();
         System.out.println("Imported words: " + words.size());
 
